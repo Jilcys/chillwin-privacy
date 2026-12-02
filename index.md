@@ -4,7 +4,7 @@ title: Chillwin Privacy Policy
 
 # Privacy Policy for Chillwin
 
-**Last updated: 6 November 2026**
+**Last updated: 2 December 2026**
 
 Chillwin is a single-player, offline game developed by Jilcys. This policy
 explains what the app does and does not do with your information.
@@ -41,7 +41,7 @@ identifier, or device identifier. Android's automatic cloud backup is
 disabled for this app, so the file is not copied to any Google service.
 
 Uninstalling Chillwin deletes this file and all progress with it. You can
-also erase it at any time from **Settings → Reset Progress** inside the game.
+also erase it at any time from **Settings → Reset All Data** inside the game.
 
 ## Transfer codes
 
@@ -82,3 +82,5 @@ described here.
 ## Contact
 
 Questions about this policy: **info.chillwin@gmail.com**
+
+See also the [Terms of Service](terms/).
